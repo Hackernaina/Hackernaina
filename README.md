@@ -1,8 +1,6 @@
 ## Hi there 👋
 I'm Nainika 
-## 👀 Profile Views
 
-![Profile Views](https://komarev.com/ghpvc/?username=hackernaina&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge)
 ## 🛠️ Tech Stack
 
 ### 💻 Languages & Web Development
